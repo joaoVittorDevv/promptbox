@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Briefcase-Version: 0.3.25
+Name: promptbox
+Formal-Name: PromptBox
+App-ID: com.promptbox.promptbox
+Version: 1.0.0
+Home-page: https://github.com/user/promptbox
+Download-URL: https://github.com/user/promptbox
+Author: PromptBox Developer
+Author-email: dev@promptbox.com
+Summary: Aplicação desktop para armazenar, buscar e organizar prompts para LLMs

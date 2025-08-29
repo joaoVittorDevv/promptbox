@@ -1,0 +1,134 @@
+[build-system]
+requires = ["briefcase"]
+build-backend = "briefcase.app"
+
+[project]
+name = "promptbox"
+formal_name = "PromptBox"
+version = "1.0.0"
+description = "Aplicação desktop minimalista para organizar prompts de LLMs"
+long_description = """PromptBox é uma aplicação desktop elegante e minimalista para armazenar, 
+buscar e organizar seus prompts e instruções para LLMs. Tudo executado localmente, 
+com instalação simples no Ubuntu e inicialização automática no login."""
+authors = [
+    {name = "PromptBox Developer", email = "dev@promptbox.com"},
+]
+license = {text = "MIT"}
+requires-python = ">=3.9"
+dependencies = [
+    "PySide6>=6.5.0",
+    "sqlmodel>=0.0.8",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/promptbox/promptbox"
+Repository = "https://github.com/promptbox/promptbox"
+
+[project.scripts]
+promptbox = "promptbox.__main__:main"
+
+# Configuração do Briefcase
+[tool.briefcase]
+project_name = "PromptBox"
+bundle = "com.promptbox"
+version = "1.0.0"
+url = "https://github.com/user/promptbox"
+license.file = "LICENSE"
+author = "PromptBox Developer"
+author_email = "dev@promptbox.com"
+
+[tool.briefcase.app.promptbox]
+formal_name = "PromptBox"
+description = "Aplicação desktop para armazenar, buscar e organizar prompts para LLMs"
+long_description = """PromptBox é uma aplicação desktop elegante e minimalista para armazenar, 
+buscar e organizar seus prompts e instruções para LLMs. Tudo executado localmente, 
+com instalação simples no Ubuntu e inicialização automática no login.
+
+Características principais:
+• Interface minimalista com tema escuro inspirado no ChatGPT
+• Organização por tags para categorizar seus prompts
+• Busca rápida por título ou conteúdo
+• Export/Import em JSON e YAML para backup
+• 100% offline - seus dados ficam no seu computador
+• Instalação nativa via pacote .deb no Ubuntu
+• Autostart configurável para iniciar com o sistema
+
+Ideal para desenvolvedores, pesquisadores e usuários que precisam organizar
+e acessar rapidamente suas instruções para LLMs."""
+icon = "promptbox/resources/icons/promptbox"
+sources = ["promptbox"]
+requires = [
+    "PySide6>=6.5.0",
+    "sqlmodel>=0.0.8",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0",
+]
+python_version = "3.12"
+
+[tool.briefcase.app.promptbox.macOS]
+requires = [
+    "PySide6>=6.5.0",
+    "sqlmodel>=0.0.8",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0",
+]
+
+[tool.briefcase.app.promptbox.linux]
+requires = [
+    "PySide6>=6.5.0",
+    "sqlmodel>=0.0.8",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0",
+]
+
+[tool.briefcase.app.promptbox.linux.appimage]
+system_requires = [
+    "libgl1-mesa-glx",
+    "libxcb-xinerama0",
+    "libxcb-icccm4",
+    "libxcb-image0",
+    "libxcb-keysyms1",
+    "libxcb-randr0",
+    "libxcb-render-util0",
+    "libxcb-xfixes0",
+    "libxcb-shape0",
+]
+
+[tool.briefcase.app.promptbox.linux.deb]
+system_requires = [
+    "libgl1-mesa-glx",
+    "libxcb-xinerama0",
+    "libxcb-icccm4",
+    "libxcb-image0",
+    "libxcb-keysyms1",
+    "libxcb-randr0",
+    "libxcb-render-util0",
+    "libxcb-xfixes0",
+    "libxcb-shape0",
+]
+
+[tool.briefcase.app.promptbox.linux.rpm]
+system_requires = [
+    "libgl1-mesa-glx",
+    "libxcb-xinerama0",
+    "libxcb-icccm4",
+    "libxcb-image0",
+    "libxcb-keysyms1",
+    "libxcb-randr0",
+    "libxcb-render-util0",
+    "libxcb-xfixes0",
+    "libxcb-shape0",
+]
+
+[tool.briefcase.app.promptbox.windows]
+requires = [
+    "PySide6>=6.5.0",
+    "sqlmodel>=0.0.8",
+    "pydantic>=2.0.0",
+    "PyYAML>=6.0",
+]
+
+[tool.briefcase.app.promptbox.windows.msi]
+system_installer = true
